@@ -72,8 +72,8 @@
                 "id": 496233655,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T03:16:40Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-28T06:45:40Z",
+                "open_issues": 31,
                 "owner": "drl990114",
                 "repo": "MarkFlowy",
                 "stars": 2447,
@@ -114,7 +114,7 @@
                 "open_issues": 82,
                 "owner": "purocean",
                 "repo": "yn",
-                "stars": 6783,
+                "stars": 6784,
                 "topics": [
                   "agent",
                   "chatgpt",
@@ -153,10 +153,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-25T05:35:46Z",
-                "open_issues": 300,
+                "open_issues": 301,
                 "owner": "marktext",
                 "repo": "marktext",
-                "stars": 64455,
+                "stars": 64481,
                 "topics": [
                   "editor",
                   "electron",
@@ -187,10 +187,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-27T14:35:53Z",
-                "open_issues": 54,
+                "open_issues": 53,
                 "owner": "pbek",
                 "repo": "QOwnNotes",
-                "stars": 5977,
+                "stars": 5982,
                 "topics": [
                   "bookmark",
                   "c-plus-plus",
@@ -228,11 +228,11 @@
                 "id": 115446081,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T18:34:12Z",
+                "last_commit": "2026-11-28T10:45:17Z",
                 "open_issues": 522,
                 "owner": "Zettlr",
                 "repo": "Zettlr",
-                "stars": 13971,
+                "stars": 13972,
                 "topics": [
                   "desktop",
                   "docx",
@@ -267,11 +267,11 @@
                 "id": 41199796,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T14:37:41Z",
+                "last_commit": "2026-11-28T23:04:25Z",
                 "open_issues": 22,
                 "owner": "KDE",
                 "repo": "ghostwriter",
-                "stars": 5057,
+                "stars": 5060,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:26:39.134Z"
@@ -292,7 +292,7 @@
                 "open_issues": 8,
                 "owner": "snooky234",
                 "repo": "scribedog",
-                "stars": 22,
+                "stars": 23,
                 "topics": [
                   "ai-agent",
                   "dictation",
@@ -372,7 +372,7 @@
                 "id": 768645046,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-26T12:37:39Z",
+                "last_commit": "2026-11-28T04:50:27Z",
                 "open_issues": 0,
                 "owner": "igormironchik",
                 "repo": "markdown-tools",
@@ -404,7 +404,7 @@
                 "open_issues": 95,
                 "owner": "erictli",
                 "repo": "scratch",
-                "stars": 1658,
+                "stars": 1660,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:26:39.134Z"
@@ -468,7 +468,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:20:15.524Z",
+    "last_updated": "2026-11-29T02:09:55.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome markdown editors & (pre)viewers for Linux, Apple OS X, Microsoft Windows, the World Wide Web & more",
@@ -477,10 +477,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-08-06T08:08:45Z",
-      "open_issues": 152,
+      "open_issues": 157,
       "owner": "mundimark",
       "repo": "awesome-markdown-editors",
-      "stars": 2297,
+      "stars": 2298,
       "topics": []
     },
     "original_repository_sha": "1fb5fa82b1f9659fff691dd1e42dfda43cfec96d",
